@@ -1,0 +1,2 @@
+import { photoSrcSet } from '@/lib/tfra-content';
+export function Photo({ src, alt, className = '', eager = false, note = 'Illustrative photograph', sizes = '100vw' }: { src: string; alt: string; className?: string; eager?: boolean; note?: string; sizes?: string }) { return <figure className={`photo ${className}`}><img src={src} srcSet={photoSrcSet(src)} sizes={photoSrcSet(src) ? sizes : undefined} alt={alt} width={1344} height={768} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : 'auto'}/>{note && <figcaption>{note}</figcaption>}</figure>; }

@@ -1,0 +1,275 @@
+{
+  "seasons": [
+    {
+      "application_url": "",
+      "commitments": "We meet Tuesdays and Thursdays at lunch. Email us for the meeting location.",
+      "current": true,
+      "id": "6ab0ac1c216bbdf",
+      "package_url": "",
+      "recruitment": "Turner Fenton Secondary School students can get involved in Hardware, Software, Administration and Outreach. The 2026–27 competition team has been selected.",
+      "title": "2026–27",
+      "supervisor": "Mr. Timothy Shing",
+      "description": "Our 2026–27 team is developing Skyfall for Launch Canada Junior 2027."
+    },
+    {
+      "application_url": "",
+      "commitments": "",
+      "current": false,
+      "id": "d5421e2b5ea1224",
+      "package_url": "",
+      "recruitment": "",
+      "title": "2025–26",
+      "description": "In 2025–26, 52 students worked on Goldeneye, our entry in the 2026 Launch Canada Challenge."
+    },
+    {
+      "id": "spectre2025",
+      "title": "2024–25",
+      "current": false,
+      "description": "In 2024–25, TFRA launched and recovered Spectre at Launch Canada.",
+      "recruitment": "",
+      "commitments": "",
+      "application_url": "",
+      "package_url": ""
+    }
+  ],
+  "members": [
+    {
+      "bio": "Coordinates the departments working on Skyfall and represents TFRA at Turner Fenton.",
+      "department": "Administration",
+      "id": "97b1919371177d5",
+      "image": "",
+      "name": "Viduna Pilanavithanage",
+      "role": "President",
+      "season": "6ab0ac1c216bbdf"
+    },
+    {
+      "bio": "Coordinates partnerships, communications and community outreach.",
+      "department": "Administration",
+      "id": "301a79dfe66fe74",
+      "image": "",
+      "name": "Yash Tomar",
+      "role": "Administration Lead",
+      "season": "6ab0ac1c216bbdf"
+    },
+    {
+      "bio": "Leads the team responsible for the airframe, fabrication and recovery systems.",
+      "department": "Hardware",
+      "id": "f5370f4717f1791",
+      "image": "",
+      "name": "Ismail Ait Simmou",
+      "role": "Hardware Lead",
+      "season": "6ab0ac1c216bbdf"
+    },
+    {
+      "id": "software27",
+      "name": "Yash Guron",
+      "department": "Software",
+      "role": "Software Lead",
+      "season": "6ab0ac1c216bbdf",
+      "image": "",
+      "bio": "Leads work on flight software, data collection and the ground station."
+    }
+  ],
+  "rockets": [
+    {
+      "body": "How does a rocket’s structure respond to flight? Project Poseidon will use a network of piezoelectric sensors to record vibrations in Skyfall’s airframe.\n\nStudents are developing the avionics and data acquisition system. Live telemetry will let the ground team follow the flight, and the recorded measurements will support a closer look at the structure after recovery.",
+      "figures": "",
+      "id": "e874d9a5041d537",
+      "image": "https://horizons-cdn.hostinger.com/12a965a3-1177-4e6b-a782-86c39023912c/img_3385-p87Ge.jpg",
+      "image_note": "",
+      "name": "Skyfall",
+      "order": 0,
+      "season": "6ab0ac1c216bbdf",
+      "slug": "skyfall",
+      "status": "In development",
+      "summary": "Skyfall will carry Project Poseidon, a student-built payload for Launch Canada Junior 2027.",
+      "telemetry": null,
+      "video_url": "",
+      "gallery": [],
+      "specs": [
+        "Launch Canada Junior 2027",
+        "Project Poseidon · Structural health monitoring",
+        "Student-designed avionics and real-time telemetry"
+      ]
+    },
+    {
+      "body": "On October 26, 2025, we began work on Goldeneye, Project 41 in the 2026 Launch Canada Challenge. Our 52-member team wanted to measure how the rocket moved as it crossed the speed of sound.\n\nSpectre taught us how much time we could lose taking the rocket apart to check the electronics. For Goldeneye, we redesigned the avionics bay to make those checks easier.\n\nStudents built a custom data acquisition system and a ground station to follow live telemetry. A pressure sensor was designed to measure airspeed through the sound barrier.",
+      "figures": "TFRA reports a top speed of Mach 1.16 and an altitude above 12,100 ft. The team placed 11th in its Launch Canada category.",
+      "id": "36a93b1be321a0d",
+      "image": "https://horizons-cdn.hostinger.com/12a965a3-1177-4e6b-a782-86c39023912c/49fc55eb-70ca-4f71-885c-0c1d0c41cb82-cvxRH.jpg",
+      "image_note": "",
+      "name": "Goldeneye",
+      "order": 1,
+      "season": "d5421e2b5ea1224",
+      "slug": "goldeneye",
+      "status": "Flown · 2026",
+      "summary": "Goldeneye flew faster than sound at Launch Canada 2026. TFRA placed 11th in its category.",
+      "telemetry": null,
+      "video_url": "",
+      "gallery": [],
+      "specs": [
+        "Launch Canada 2026 · Project 41",
+        "Single stage · 4-inch carbon fibre airframe",
+        "Student-built data acquisition and live telemetry"
+      ]
+    },
+    {
+      "body": "Spectre took Turner Fenton Secondary School to Launch Canada in 2025. A grant from the Peel District School Board’s Leading Education Innovation Project helped fund the build.\n\nAfter the flight, we carried one lesson into Goldeneye. Students needed easier access to the electronics so they could troubleshoot without taking the rocket apart.",
+      "figures": "",
+      "id": "ce77428256841e7",
+      "image": "/spectre.webp",
+      "image_note": "",
+      "name": "Spectre",
+      "order": 2,
+      "season": "spectre2025",
+      "slug": "spectre",
+      "status": "Flown · 2025",
+      "summary": "Our first Launch Canada flight ended with a successful recovery in 2025.",
+      "telemetry": null,
+      "video_url": "",
+      "gallery": [
+        "/spectre-launch.webp",
+        "https://horizons-cdn.hostinger.com/12a965a3-1177-4e6b-a782-86c39023912c/img_9049-oZ6ua.JPG"
+      ],
+      "specs": [
+        "Launch Canada 2025",
+        "Launched and recovered"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "introducing-skyfall",
+      "slug": "introducing-skyfall",
+      "title": "Introducing Skyfall, Our 2026–27 Competition Rocket",
+      "category": "Team Update",
+      "summary": "With Goldeneye successfully launched and recovered, we've started working on Skyfall, our entry for Launch Canada 2027.",
+      "body": "This year, we're taking on more of the design and manufacturing ourselves. Our hardware team is working on a carbon fibre nosecone, a custom aluminium stepped tip, an aluminium boattail and improvements to our recovery system.\n\nOn the software side, we're designing a new data acquisition board, improving our ground station and developing a structural health monitoring payload, Project Poseidon.\n\nWe're currently working through design revisions, simulations and preliminary testing before moving into manufacturing.",
+      "season": "6ab0ac1c216bbdf",
+      "rocket": "e874d9a5041d537",
+      "date": "2026-12",
+      "event_date": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "id": "project-poseidon",
+      "slug": "project-poseidon",
+      "title": "Project Poseidon and Structural Health Monitoring",
+      "category": "Payload Development",
+      "summary": "One of the challenges of working with composite materials is that damage isn't always visible from the outside. A rocket can appear perfectly intact after recovery while having internal cracks or delamination.",
+      "body": "This got us thinking. Could we use sensors inside Skyfall to identify where and when potential damage occurred?\n\nProject Poseidon is our attempt at answering that question. We're investigating the use of piezoelectric sensors mounted along the avionics bay coupler to measure vibrations and mechanical disturbances throughout flight.\n\nBy comparing how signals travel between sensors, we hope to identify unusual structural behaviour and eventually estimate the location of impacts.\n\nOur long-term goal is to reconstruct these events on a 3D model of Skyfall after recovery, allowing us to identify areas that may require further inspection.",
+      "season": "6ab0ac1c216bbdf",
+      "rocket": "e874d9a5041d537",
+      "date": "2026-12",
+      "event_date": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "id": "data-acquisition",
+      "slug": "data-acquisition",
+      "title": "Redesigning Our Data Acquisition System",
+      "category": "Software",
+      "summary": "Goldeneye's custom data acquisition system successfully collected flight data during Launch Canada 2026. For Skyfall, we're revisiting the design and looking at where we can improve.",
+      "body": "We're currently designing a new PCB in KiCad, reviewing sensor accuracy, increasing sampling capabilities and exploring ways to integrate Project Poseidon into our existing electronics while keeping mass and space requirements to a minimum.\n\nWe're also working on improvements to our telemetry system and how flight data is displayed and processed at our ground station.",
+      "season": "6ab0ac1c216bbdf",
+      "rocket": "e874d9a5041d537",
+      "date": "2026-12",
+      "event_date": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "id": "piezoelectric-testing",
+      "slug": "piezoelectric-testing",
+      "title": "Beginning Piezoelectric Sensor Testing",
+      "category": "Research",
+      "summary": "We've received our first piezoelectric sensor and are preparing a series of small-scale experiments for Project Poseidon.",
+      "body": "Our first tests will look at how consistently we can detect impacts, how signals change with distance and how much background vibration affects our measurements.\n\nWe'll start with readily available materials before moving on to fibreglass samples representative of Skyfall's airframe. These experiments will help us determine how many sensors we need and where they should be mounted.",
+      "season": "6ab0ac1c216bbdf",
+      "rocket": "e874d9a5041d537",
+      "date": "2026-12",
+      "event_date": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "body": "The camera would show us what the rocket sees. The logger would record what the instruments measure. We’re also planning a radio link so the ground team can follow the flight as it happens.",
+      "category": "Build update",
+      "date": "2026-12-12 00:00:00.000Z",
+      "event_date": "",
+      "id": "60ec85b0e121eda",
+      "image": "",
+      "published": true,
+      "rocket": "e874d9a5041d537",
+      "season": "6ab0ac1c216bbdf",
+      "slug": "skyfall-camera",
+      "summary": "Our December plan pairs an onboard camera with a student-built flight logger.",
+      "title": "Planning Skyfall’s camera payload",
+      "archived": true
+    },
+    {
+      "body": "Our November sponsorship proposal shared the results of Project 41. Competing alongside university teams, Turner Fenton finished 11th in its category.",
+      "category": "Competition",
+      "date": "2026-11-02 00:00:00.000Z",
+      "event_date": "",
+      "id": "0aa9fa51d39a853",
+      "image": "",
+      "published": true,
+      "rocket": "36a93b1be321a0d",
+      "season": "6ab0ac1c216bbdf",
+      "slug": "goldeneye-results",
+      "summary": "TFRA reported Mach 1.16 and an altitude above 12,100 ft at Launch Canada 2026.",
+      "title": "Goldeneye breaks the sound barrier",
+      "archived": true
+    },
+    {
+      "body": "In 2025, an engineer from MDA Space’s satellite division joined our National Organisation of Canadian Student Aerospace speaker series to talk about building a career in aerospace.\n\nIn 2026, a propulsion engineer from NordSpace shared their path into the field. Students kept the conversation going for more than 30 minutes of questions.",
+      "category": "Outreach",
+      "date": "2026-07-10 00:00:00.000Z",
+      "event_date": "",
+      "id": "810d64cdf06cf2c",
+      "image": "",
+      "published": true,
+      "rocket": "",
+      "season": "d5421e2b5ea1224",
+      "slug": "aerospace-speakers",
+      "summary": "Our first NOCSA talk brought together 45 students and guests from several high schools.",
+      "title": "Students meet engineers from MDA Space and NordSpace",
+      "archived": true
+    }
+  ],
+  "sponsors": [],
+  "pastRockets": [
+    "Stallion",
+    "Vanguard"
+  ],
+  "events": [
+    {
+      "title": "Stallion Relaunch",
+      "description": "We're planning to bring Stallion back to the launch pad to test our student-designed aluminium stepped tip, carbon fibre nosecone and head-end dual-deployment recovery design ahead of Skyfall's flight.",
+      "when": "2027 · Date TBA"
+    },
+    {
+      "title": "Project Poseidon Ground Testing",
+      "description": "We'll conduct controlled impact and vibration experiments to evaluate sensor placement, signal quality and structural wave propagation through fibreglass.",
+      "when": "Winter 2027 · Date TBA"
+    },
+    {
+      "title": "Skyfall Manufacturing and Assembly",
+      "description": "We'll begin fabricating and assembling Skyfall's airframe, aerostructures, recovery hardware, avionics and experimental payload.",
+      "when": "2027 · Date TBA"
+    },
+    {
+      "title": "Skyfall Ground Testing",
+      "description": "We'll test our recovery system, onboard electronics, telemetry and payload integration before preparing Skyfall for competition.",
+      "when": "2027 · Date TBA"
+    },
+    {
+      "title": "Launch Canada 2027",
+      "description": "TFRA plans to return to Launch Canada with Skyfall, competing in the Junior category and presenting the research and engineering behind Project Poseidon.",
+      "when": "2027 · Date TBA"
+    }
+  ]
+}

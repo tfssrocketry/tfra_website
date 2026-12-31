@@ -1,0 +1,16 @@
+import contacts from '@/data/contacts.json';
+import { ArrowUpRight } from 'lucide-react';
+import { pocketbaseClient } from '@/lib/pocketbase-client';
+import { useFormSubmission } from '@/hooks/use-form-submission';
+export function InquiryForm({ interest = 'General inquiry' }: { interest?: string }) {
+ const form = useFormSubmission({ submit: (_values, data) => pocketbaseClient.collection('inquiries').create(data, { requestKey: null }) });
+ const preview = import.meta.env.DEV;
+ function composeEmail(event: React.FormEvent<HTMLFormElement>) {
+   event.preventDefault();
+   const data = new FormData(event.currentTarget);
+   const subject = encodeURIComponent('TFRA - ' + data.get('interest'));
+   const body = encodeURIComponent(['message', 'name', 'organization', 'email'].map(field => data.get(field)).filter(Boolean).join('\n\n'));
+   window.location.href = 'mailto:' + contacts.email + '?subject=' + subject + '&body=' + body;
+ }
+ return <section className="section contact-section" id="inquiry"><div><p className="eyebrow">OPEN A CONVERSATION</p><h2>LET’S GET<br/>TO WORK.</h2><p>Tell us about your club, speaker event or partnership idea and how we can help.</p><p className="small-muted">Brampton, Ontario, Canada</p><p className="recipient-pending"><strong><a href={"mailto:"+contacts.email}>{contacts.email}</a> · <a href={contacts.instagram}>@tfss.rocketry</a></strong><br/><a href={contacts.linktree}>Linktree</a> · <a href={contacts.website}>tfssrocketry.com</a></p></div><form onSubmit={preview ? composeEmail : form.onSubmit} className="inquiry-form"><input {...form.honeypotProps}/><div className="form-pair"><label>Your name<input name="name" required maxLength={160} autoComplete="name" placeholder="Full name"/></label><label>Email address<input name="email" type="email" required autoComplete="email" placeholder="you@organization.ca"/></label></div><label>Organization / school<input name="organization" maxLength={200} placeholder="Optional"/></label><label>I’m interested in<select key={interest} name="interest" defaultValue={interest}>{['Funding','Materials or fabrication','Mentorship','General inquiry'].map(v => <option key={v}>{v}</option>)}</select></label><label>Your message<textarea name="message" required maxLength={10000} rows={5} placeholder="A little about you and what you have in mind…"/></label><label className="consent"><input name="consent" type="checkbox" value="true" required/>I agree that TFRA may use these details to respond to my inquiry. My details will not be published.</label>{Object.entries(form.fieldErrors).map(([key,error]) => <p className="form-error" key={key}>{key}: {error}</p>)}<button className="button" disabled={form.isSubmitting}>{preview ? 'Open email draft' : form.isSubmitting ? 'Sending…' : 'Send inquiry'}<ArrowUpRight size={18}/></button><div aria-live="polite">{form.isSuccess && <p className="form-success">Thank you. Your message has been saved privately. To reach us by email, write to {contacts.email}.</p>}{form.isError && <p className="form-error">{form.errorStatus === 429 ? 'Too many attempts. Please wait a few minutes and try again.' : 'Your inquiry could not be sent. Please check the fields and try again.'}</p>}</div></form></section>;
+}

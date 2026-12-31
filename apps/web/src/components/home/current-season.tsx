@@ -1,0 +1,5 @@
+import { Link } from 'react-router';
+import { ArrowUpRight } from 'lucide-react';
+import { Photo } from '@/components/photo';
+import type { Rocket } from '@/lib/tfra-content';
+export function CurrentSeason({ rocket, season = '2026–27' }: { rocket?: Rocket; season?: string }) { if (!rocket) return null; return <section className="section current-section" id="current"><div className="section-heading"><p className="eyebrow"><span>01 /</span> IN THE WORKSHOP</p><span className="tag">{season} SEASON</span></div><div className="feature-grid"><div className="feature-copy"><span className="status"><i className="status-dot"/>{rocket.status}</span><h2>{rocket.name.toUpperCase()}<span className="orange">.</span></h2><p className="lead">THE NEXT CHAPTER IS<br/>UNDER CONSTRUCTION.</p><p>{rocket.summary}</p><Link to={`/rockets/${rocket.slug}`} className="text-link">Inside the {rocket.name} project <ArrowUpRight size={20}/></Link><div className="spec-line"><span>DESIGN → BUILD → TEST → FLY</span><span>TFRA / 06</span></div></div><Photo src={rocket.image} alt={rocket.name + " project"} note="" sizes="(min-width: 800px) 55vw, 100vw"/></div></section>; }
