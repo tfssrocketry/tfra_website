@@ -4,7 +4,7 @@ import { pocketbaseClient } from '@/lib/pocketbase-client';
 import { useFormSubmission } from '@/hooks/use-form-submission';
 export function InquiryForm({ interest = 'General inquiry' }: { interest?: string }) {
  const form = useFormSubmission({ submit: (_values, data) => pocketbaseClient.collection('inquiries').create(data, { requestKey: null }) });
- const preview = import.meta.env.DEV;
+ const preview = import.meta.env.DEV || import.meta.env.VITE_TFRA_STATIC === '1';
  function composeEmail(event: React.FormEvent<HTMLFormElement>) {
    event.preventDefault();
    const data = new FormData(event.currentTarget);

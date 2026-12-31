@@ -1,0 +1,8 @@
+DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Keep source and local configuration private when deploying the Git root.
+RewriteRule ^(apps|node_modules|dist|\.git|\.github)(/|$) - [F,L,NC]
+RewriteRule ^(\.(?!well-known/)|[^/]+\.(md|py|toml|lock|json|mjs|htaccess)$) - [F,L,NC]
+</IfModule>
+
